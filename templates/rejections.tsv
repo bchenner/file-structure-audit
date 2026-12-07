@@ -1,0 +1,2 @@
+date	area	quote	class	enforced_by
+2026-12-04	sales chart	"x-axis dates look random"	chart-axis-ticks	check: x-axis-ticks

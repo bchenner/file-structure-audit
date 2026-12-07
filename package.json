@@ -1,0 +1,20 @@
+{
+  "name": "file-structure-audit",
+  "version": "0.1.0",
+  "description": "Audit a repo for where its rules live (architecture, checks, verification, prose) and overhaul it in levels so AI coding agents actually follow them.",
+  "type": "module",
+  "bin": {
+    "file-structure-audit": "bin/audit.mjs",
+    "ablate-prep": "bin/ablate-prep.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "audit": "node bin/audit.mjs .",
+    "check": "node templates/checks/check.mjs --self-test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["ai-agents", "claude-code", "agents-md", "claude-md", "repo-audit", "lint", "developer-experience"],
+  "license": "MIT"
+}

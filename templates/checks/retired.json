@@ -1,0 +1,3 @@
+[
+  { "term": "whitelist|blacklist", "use": "allowlist / blocklist", "retired": "2026-12-04", "why": "renamed; the old word kept coming back from stale docs" }
+]

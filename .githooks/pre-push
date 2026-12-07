@@ -1,0 +1,6 @@
+#!/bin/sh
+# Same checks as CI, before anything leaves the machine. Install: git config core.hooksPath .githooks
+set -e
+npx --yes @biomejs/biome@1.9.4 lint .
+npm test --silent
+node bin/audit.mjs . --strict > /dev/null

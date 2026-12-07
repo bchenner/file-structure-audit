@@ -1,0 +1,9 @@
+#!/bin/sh
+# Gate at the irreversible step: nothing reaches the shared branch with new check failures.
+# Install once per clone:  git config core.hooksPath .githooks
+# Counts only what the push adds, so an old red baseline never blocks adoption.
+set -e
+base=$(git rev-parse --verify --quiet origin/main || git rev-parse --verify --quiet origin/master || echo "")
+if [ -z "$base" ]; then exit 0; fi
+node scripts/check/check.mjs --changed "$base"
+npm test --silent

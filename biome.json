@@ -1,0 +1,14 @@
+{
+  "$schema": "https://biomejs.dev/schemas/1.9.4/schema.json",
+  "files": { "ignore": ["node_modules"] },
+  "formatter": { "enabled": false },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "recommended": true,
+      "complexity": { "noForEach": "off" },
+      "style": { "noParameterAssign": "off", "useTemplate": "off", "noUselessElse": "off" },
+      "suspicious": { "noControlCharactersInRegex": "off" }
+    }
+  }
+}
